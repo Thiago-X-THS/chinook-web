@@ -12,6 +12,8 @@ const db = new sqlite.Database(dbPath, (err) => {
         return
     };
     
+    //printa o text mais o pah que é o endereço do BD nos arquivos:
+    //Conectado no SQLite: C:\vsc\chinook\database\chinookDB.sqlite
     console.log("Conectado no SQLite:", dbPath);
 });
 
